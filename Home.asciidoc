@@ -11,6 +11,6 @@ Some of my thoughts to solve the performance problems were ... very creative ...
 
 == Why is this editor faster rendering JSON than other eclipse plugins?
 
-- One liners having more than xx (x=currently 1000 characters but not at least 5 new line characters, will be automatically pretty printed. This will extremely speed up editor behaviour!
+- One liners having more than x (x=currently 1000 characters but not at least 5 new line characters, will be automatically pretty printed. This will extremely speed up editor behaviour!
 - Outline will be disabled per default and must be enabled when needed (in outline view)
 - Uses https://github.com/FasterXML/jackson to do JSON operations, so very fast 
