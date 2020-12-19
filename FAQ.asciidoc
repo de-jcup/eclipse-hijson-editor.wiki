@@ -1,0 +1,13 @@
+== How can I have suitable colours in Dark Theme?
+
+Please just go to preferences, search for "hijson" and press at syntax color page the "Restore defaults for dark theme" button - or customize the button as you like.
+
+image::https://user-images.githubusercontent.com/11644753/102690404-7e875480-4205-11eb-852e-c73fbfb1250b.png[]
+
+After dark theme colors are applied, it is suitable for dark theme:
+
+image::https://user-images.githubusercontent.com/11644753/102690474-ed64ad80-4205-11eb-9036-e54535d9f029.png[]
+
+But feel free to customize colors..
+
+NOTE: Why not having a out-of-the-box dark theme apply? I have tried it and sometimes it works and somtimes not. As far as it is not stable I will always provide the "Restore defaults for dark theme" button on all "de-jcup" eclipse plugins which will always work.
